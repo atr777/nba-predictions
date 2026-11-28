@@ -241,3 +241,8 @@ date,logged_at_et,away_team,home_team,pick,pick_prob,home_win_prob,away_score,ho
 20261125,2026-11-25T07:02:49,Phoenix Suns,Houston Rockets,Houston Rockets,0.65,0.65,104,116,1
 20261125,2026-11-25T07:02:49,Sacramento Kings,Golden State Warriors,Golden State Warriors,0.65,0.65,110,129,1
 20261125,2026-11-25T07:02:49,San Antonio Spurs,Portland Trail Blazers,San Antonio Spurs,0.5852,0.4148,111,116,0
+20261128,2026-11-28T07:04:05,Orlando Magic,Washington Wizards,Orlando Magic,0.515,0.485,,,
+20261128,2026-11-28T07:04:05,Brooklyn Nets,Charlotte Hornets,Charlotte Hornets,0.7878,0.7878,,,
+20261128,2026-11-28T07:04:05,Indiana Pacers,Chicago Bulls,Chicago Bulls,0.7888,0.7888,,,
+20261128,2026-11-28T07:04:05,Oklahoma City Thunder,Milwaukee Bucks,Oklahoma City Thunder,0.7853,0.2147,,,
+20261128,2026-11-28T07:04:05,Philadelphia 76ers,Houston Rockets,Houston Rockets,0.65,0.65,,,
