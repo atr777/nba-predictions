@@ -241,8 +241,18 @@ date,logged_at_et,away_team,home_team,pick,pick_prob,home_win_prob,away_score,ho
 20261125,2026-11-25T07:02:49,Phoenix Suns,Houston Rockets,Houston Rockets,0.65,0.65,104,116,1
 20261125,2026-11-25T07:02:49,Sacramento Kings,Golden State Warriors,Golden State Warriors,0.65,0.65,110,129,1
 20261125,2026-11-25T07:02:49,San Antonio Spurs,Portland Trail Blazers,San Antonio Spurs,0.5852,0.4148,111,116,0
-20261128,2026-11-28T07:04:05,Orlando Magic,Washington Wizards,Orlando Magic,0.515,0.485,,,
-20261128,2026-11-28T07:04:05,Brooklyn Nets,Charlotte Hornets,Charlotte Hornets,0.7878,0.7878,,,
-20261128,2026-11-28T07:04:05,Indiana Pacers,Chicago Bulls,Chicago Bulls,0.7888,0.7888,,,
-20261128,2026-11-28T07:04:05,Oklahoma City Thunder,Milwaukee Bucks,Oklahoma City Thunder,0.7853,0.2147,,,
-20261128,2026-11-28T07:04:05,Philadelphia 76ers,Houston Rockets,Houston Rockets,0.65,0.65,,,
+20261128,2026-11-28T07:04:05,Orlando Magic,Washington Wizards,Orlando Magic,0.515,0.485,116,91,1
+20261128,2026-11-28T07:04:05,Brooklyn Nets,Charlotte Hornets,Charlotte Hornets,0.7878,0.7878,118,116,0
+20261128,2026-11-28T07:04:05,Indiana Pacers,Chicago Bulls,Chicago Bulls,0.7888,0.7888,107,108,1
+20261128,2026-11-28T07:04:05,Oklahoma City Thunder,Milwaukee Bucks,Oklahoma City Thunder,0.7853,0.2147,111,119,0
+20261128,2026-11-28T07:04:05,Philadelphia 76ers,Houston Rockets,Houston Rockets,0.65,0.65,93,131,1
+20261129,2026-11-29T07:02:37,Miami Heat,Cleveland Cavaliers,Miami Heat,0.5008,0.4992,,,
+20261129,2026-11-29T07:02:37,Los Angeles Lakers,Memphis Grizzlies,Memphis Grizzlies,0.5469,0.5469,,,
+20261129,2026-11-29T07:02:37,Boston Celtics,San Antonio Spurs,San Antonio Spurs,0.65,0.65,,,
+20261129,2026-11-29T07:02:37,Phoenix Suns,Utah Jazz,Phoenix Suns,0.6995,0.3005,,,
+20261129,2026-11-29T07:02:37,Orlando Magic,Detroit Pistons,Detroit Pistons,0.8211,0.8211,,,
+20261129,2026-11-29T07:02:37,Atlanta Hawks,New York Knicks,New York Knicks,0.65,0.65,,,
+20261129,2026-11-29T07:02:37,Denver Nuggets,Toronto Raptors,Denver Nuggets,0.5256,0.4744,,,
+20261129,2026-11-29T07:02:37,New Orleans Pelicans,Portland Trail Blazers,Portland Trail Blazers,0.8785,0.8785,,,
+20261129,2026-11-29T07:02:37,Los Angeles Clippers,Golden State Warriors,Golden State Warriors,0.65,0.65,,,
+20261129,2026-11-29T07:02:37,Minnesota Timberwolves,Sacramento Kings,Minnesota Timberwolves,0.833,0.167,,,
