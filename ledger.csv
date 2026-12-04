@@ -271,14 +271,14 @@ date,logged_at_et,away_team,home_team,pick,pick_prob,home_win_prob,away_score,ho
 20261201,2026-12-01T07:02:43,Los Angeles Clippers,Phoenix Suns,Phoenix Suns,0.7248,0.7248,104,94,0
 20261201,2026-12-01T07:02:43,Utah Jazz,Golden State Warriors,Golden State Warriors,0.75,0.75,114,110,0
 20261201,2026-12-01T07:02:43,Minnesota Timberwolves,Portland Trail Blazers,Portland Trail Blazers,0.55,0.55,113,104,0
-20261202,2026-12-02T07:03:10,Memphis Grizzlies,Detroit Pistons,Detroit Pistons,0.75,0.75,,,
-20261202,2026-12-02T07:03:10,Denver Nuggets,Philadelphia 76ers,Philadelphia 76ers,0.55,0.55,,,
-20261202,2026-12-02T07:03:10,Charlotte Hornets,Boston Celtics,Boston Celtics,0.8006,0.8006,,,
-20261202,2026-12-02T07:03:10,Orlando Magic,Dallas Mavericks,Dallas Mavericks,0.55,0.55,,,
-20261202,2026-12-02T07:03:10,New York Knicks,Milwaukee Bucks,New York Knicks,0.6403,0.3597,,,
-20261202,2026-12-02T07:03:10,Los Angeles Lakers,New Orleans Pelicans,Los Angeles Lakers,0.7262,0.2738,,,
-20261202,2026-12-02T07:03:10,Brooklyn Nets,Oklahoma City Thunder,Oklahoma City Thunder,0.8493,0.8493,,,
-20261202,2026-12-02T07:03:10,Indiana Pacers,Atlanta Hawks,Atlanta Hawks,0.8174,0.8174,,,
-20261202,2026-12-02T07:03:10,Toronto Raptors,San Antonio Spurs,San Antonio Spurs,0.8223,0.8223,,,
-20261202,2026-12-02T07:03:10,Sacramento Kings,Phoenix Suns,Phoenix Suns,0.75,0.75,,,
-20261202,2026-12-02T07:03:10,Minnesota Timberwolves,Los Angeles Clippers,Minnesota Timberwolves,0.7345,0.2655,,,
+20261202,2026-12-02T07:03:10,Memphis Grizzlies,Detroit Pistons,Detroit Pistons,0.75,0.75,89,97,1
+20261202,2026-12-02T07:03:10,Denver Nuggets,Philadelphia 76ers,Philadelphia 76ers,0.55,0.55,103,119,1
+20261202,2026-12-02T07:03:10,Charlotte Hornets,Boston Celtics,Boston Celtics,0.8006,0.8006,99,105,1
+20261202,2026-12-02T07:03:10,Orlando Magic,Dallas Mavericks,Dallas Mavericks,0.55,0.55,104,96,0
+20261202,2026-12-02T07:03:10,New York Knicks,Milwaukee Bucks,New York Knicks,0.6403,0.3597,103,114,0
+20261202,2026-12-02T07:03:10,Los Angeles Lakers,New Orleans Pelicans,Los Angeles Lakers,0.7262,0.2738,129,123,1
+20261202,2026-12-02T07:03:10,Brooklyn Nets,Oklahoma City Thunder,Oklahoma City Thunder,0.8493,0.8493,119,111,0
+20261202,2026-12-02T07:03:10,Indiana Pacers,Atlanta Hawks,Atlanta Hawks,0.8174,0.8174,127,119,0
+20261202,2026-12-02T07:03:10,Toronto Raptors,San Antonio Spurs,San Antonio Spurs,0.8223,0.8223,109,120,1
+20261202,2026-12-02T07:03:10,Sacramento Kings,Phoenix Suns,Phoenix Suns,0.75,0.75,101,116,1
+20261202,2026-12-02T07:03:10,Minnesota Timberwolves,Los Angeles Clippers,Minnesota Timberwolves,0.7345,0.2655,124,122,1
